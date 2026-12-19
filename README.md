@@ -128,6 +128,7 @@ I configured the required MySQL environment variables and database settings.
 - How to manage multiple independent containers.
 
 ### Step 4: Configured Docker Networking
+<img width="1224" height="194" alt="image" src="https://github.com/user-attachments/assets/3efa898b-d76c-4b7d-b984-d4ebe9fe845e" />
 
 Initially, the Flask application and MySQL database were running in separate containers.
 
@@ -144,6 +145,7 @@ I configured Flask to connect to MySQL using the MySQL container name.
 - Docker DNS and container name resolution.
 
 ### Step 5: Implemented Docker Volume
+<img width="1233" height="174" alt="image" src="https://github.com/user-attachments/assets/6cdff923-43ed-4ba3-a6bc-d3af98f7ae5b" />
 
 After configuring networking, I focused on database persistence.
 
@@ -159,6 +161,8 @@ I tested the persistence by removing and recreating the MySQL container.
 - Difference between container lifecycle and persistent data.
 
 ### Step 6: Verified Database Operations
+<img width="1365" height="599" alt="image" src="https://github.com/user-attachments/assets/7d8b0ccd-70b6-446a-8238-527dce6a082b" />
+<img width="1365" height="496" alt="image" src="https://github.com/user-attachments/assets/f5648e6c-027f-48ab-a19a-c0cec10b5575" />
 
 Finally, I tested the Flask application and verified that all CRUD operations were working correctly.
 
