@@ -1,4 +1,5 @@
 # NameFlow-Docker-MySQL
+<img width="1365" height="684" alt="Image-1-1" src="https://github.com/user-attachments/assets/4faf6f59-8bf5-4fa8-985b-121f612ede16" />
 
 A beginner-friendly hands-on Docker project where I built a simple Flask CRUD application integrated with MySQL to understand Docker fundamentals through practical implementation.
 
